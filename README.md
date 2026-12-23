@@ -7,4 +7,4 @@ A Better Healthcare System :
         The feature can be enabled or disabled with `General.EnableMovementDuringSurgery`
         in the BepInEx configuration menu (default: enabled).
 
-        Installation path: Tarkov SPT 4.1.6 \ BepInEx \ plugins
+        Installation path: Tarkov SPT X.X.X \ BepInEx \ plugins
